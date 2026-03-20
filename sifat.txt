@@ -1,0 +1,26 @@
+Hardy = Tangguh
+Lonely = Penyendiri
+Brave = Berani
+Adamant = Keras Kepala
+Naughty = Nakal
+Bold = Percaya Diri
+Docile = Penurut
+Relaxed = Santai
+Impish = Iseng
+Lax = Acuh
+Timid = Penakut
+Hasty = Gegabah
+Serious = Serius
+Jolly = Ceria
+Naive = Lugu
+Modest = Rendah Hati
+Mild = Lembut
+Quiet = Pendiam
+Bashful = Pemalu
+Rash = Nekat
+Calm = Tenang
+Gentle = Lembut Hati
+Sassy = Cuek
+Careful = Hati-Hati
+Quirky = Aneh
+
